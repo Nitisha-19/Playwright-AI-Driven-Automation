@@ -1,0 +1,437 @@
+- generic [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e4]:
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "$ Currency " [ref=e10] [cursor=pointer]:
+            - /url: "#"
+            - strong [ref=e11]: $
+            - text: Currency
+            - generic [ref=e12]: 
+        - listitem
+      - list [ref=e14]:
+        - listitem [ref=e15]:
+          - link " 123456789" [ref=e16] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=information/contact&language=en-gb
+            - generic [ref=e17]: 
+            - text: "123456789"
+        - listitem [ref=e18]:
+          - link " My Account " [ref=e20] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e21]: 
+            - text: My Account
+            - generic [ref=e22]: 
+        - listitem [ref=e23]:
+          - link " Wish List (0)" [ref=e24] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=account/wishlist&language=en-gb
+            - generic [ref=e25]: 
+            - text: Wish List (0)
+        - listitem [ref=e26]:
+          - link " Shopping Cart" [ref=e27] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=checkout/cart&language=en-gb
+            - generic [ref=e28]: 
+            - text: Shopping Cart
+        - listitem [ref=e29]:
+          - link " Checkout" [ref=e30] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=checkout/checkout&language=en-gb
+            - generic [ref=e31]: 
+            - text: Checkout
+  - banner [ref=e32]:
+    - generic [ref=e34]:
+      - link "Your Store" [ref=e37] [cursor=pointer]:
+        - /url: https://www.cloudberrystore.services/index.php?route=common/home&language=en-gb
+        - img "Your Store" [ref=e38]
+      - generic [ref=e40]:
+        - textbox "Search" [ref=e41]
+        - button "" [ref=e42] [cursor=pointer]:
+          - generic [ref=e43]: 
+      - generic [ref=e45]:
+        - button " 1 item(s) - $602.00" [ref=e46] [cursor=pointer]:
+          - generic [ref=e47]: 
+          - text: 1 item(s) - $602.00
+        - text:   
+  - main [ref=e48]:
+    - navigation [ref=e50]:
+      - text: 
+      - list [ref=e52]:
+        - listitem [ref=e53]:
+          - link "Desktops" [ref=e54] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20
+        - listitem [ref=e55]:
+          - link "Laptops & Notebooks" [ref=e56] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=18
+        - listitem [ref=e57]:
+          - link "Components" [ref=e58] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=25
+        - listitem [ref=e59]:
+          - link "Tablets" [ref=e60] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=57
+        - listitem [ref=e61]:
+          - link "Software" [ref=e62] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=17
+        - listitem [ref=e63]:
+          - link "Phones & PDAs" [ref=e64] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=24
+        - listitem [ref=e65]:
+          - link "Cameras" [ref=e66] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=33
+        - listitem [ref=e67]:
+          - link "MP3 Players" [ref=e68] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=34
+    - generic [ref=e69]:
+      - list [ref=e70]:
+        - listitem [ref=e71]:
+          - link "" [ref=e72] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=common/home&language=en-gb
+            - generic [ref=e73]: 
+        - listitem [ref=e74]:
+          - link "Desktops" [ref=e75] [cursor=pointer]:
+            - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20
+      - generic [ref=e76]:
+        - complementary [ref=e77]:
+          - generic [ref=e78]:
+            - link "Desktops (13)" [ref=e79] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20
+            - link "- PC (0)" [ref=e80] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20_26
+            - link "- Mac (1)" [ref=e81] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20_27
+            - link "Laptops & Notebooks (5)" [ref=e82] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=18
+            - link "Components (2)" [ref=e83] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=25
+            - link "Tablets (1)" [ref=e84] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=57
+            - link "Software (0)" [ref=e85] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=17
+            - link "Phones & PDAs (3)" [ref=e86] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=24
+            - link "Cameras (2)" [ref=e87] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=33
+            - link "MP3 Players (4)" [ref=e88] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=34
+          - link "HP Banner" [ref=e94] [cursor=pointer]:
+            - /url: index.php?route=product/manufacturer.info&manufacturer_id=7
+            - img "HP Banner" [ref=e95]
+        - generic [ref=e96]:
+          - heading "Desktops" [level=1] [ref=e97]
+          - generic [ref=e98]:
+            - img "Desktops" [ref=e100]
+            - paragraph [ref=e102]: Example of category description text
+          - separator [ref=e103]
+          - heading "Refine Search" [level=3] [ref=e104]
+          - list [ref=e107]:
+            - listitem [ref=e108]:
+              - link "PC (0)" [ref=e109] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20_26
+            - listitem [ref=e110]:
+              - link "Mac (1)" [ref=e111] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20_27
+          - generic [ref=e112]:
+            - link " Product Compare (0)" [ref=e115] [cursor=pointer]:
+              - /url: https://www.cloudberrystore.services/index.php?route=product/compare&language=en-gb
+              - generic [ref=e116]: 
+              - text: Product Compare (0)
+            - generic [ref=e118]:
+              - button "" [ref=e119] [cursor=pointer]:
+                - generic [ref=e120]: 
+              - button "" [ref=e121] [cursor=pointer]:
+                - generic [ref=e122]: 
+            - generic [ref=e124]:
+              - generic [ref=e125]: Sort By
+              - combobox "Sort By" [ref=e126]:
+                - option "Default" [selected]
+                - option "Name (A - Z)"
+                - option "Name (Z - A)"
+                - option "Price (Low > High)"
+                - option "Price (High > Low)"
+                - option "Rating (Highest)"
+                - option "Rating (Lowest)"
+                - option "Model (A - Z)"
+                - option "Model (Z - A)"
+            - generic [ref=e128]:
+              - generic [ref=e129]: Show
+              - combobox "Show" [ref=e130]:
+                - option "10" [selected]
+                - option "25"
+                - option "50"
+                - option "75"
+                - option "100"
+          - generic [ref=e131]:
+            - generic [ref=e133]:
+              - link "Apple Cinema 30\"" [ref=e135] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=42&path=20
+                - img "Apple Cinema 30\"" [ref=e136]
+              - generic [ref=e137]:
+                - generic [ref=e138]:
+                  - heading "Apple Cinema 30\"" [level=4] [ref=e139]:
+                    - link "Apple Cinema 30\"" [ref=e140] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=42&path=20
+                  - paragraph [ref=e141]: The 30-inch Apple Cinema HD Display delivers an amazing 2560 x 1600 pixel resolution. Designed speci..
+                  - generic [ref=e142]:
+                    - text: $122.00
+                    - generic [ref=e143]: "Ex Tax: $100.00"
+                - generic [ref=e144]:
+                  - button "" [ref=e145] [cursor=pointer]:
+                    - generic [ref=e146]: 
+                  - button "" [ref=e147] [cursor=pointer]:
+                    - generic [ref=e148]: 
+                  - button "" [ref=e149] [cursor=pointer]:
+                    - generic [ref=e150]: 
+            - generic [ref=e152]:
+              - link "Canon EOS 5D" [ref=e154] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=30&path=20
+                - img "Canon EOS 5D" [ref=e155]
+              - generic [ref=e156]:
+                - generic [ref=e157]:
+                  - heading "Canon EOS 5D" [level=4] [ref=e158]:
+                    - link "Canon EOS 5D" [ref=e159] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=30&path=20
+                  - paragraph [ref=e160]: Canon's press material for the EOS 5D states that it 'defines (a) new D-SLR category', while we're n..
+                  - generic [ref=e161]:
+                    - text: $122.00
+                    - generic [ref=e162]: "Ex Tax: $100.00"
+                - generic [ref=e163]:
+                  - button "" [ref=e164] [cursor=pointer]:
+                    - generic [ref=e165]: 
+                  - button "" [ref=e166] [cursor=pointer]:
+                    - generic [ref=e167]: 
+                  - button "" [ref=e168] [cursor=pointer]:
+                    - generic [ref=e169]: 
+            - generic [ref=e171]:
+              - link "HP LP3065" [ref=e173] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=47&path=20
+                - img "HP LP3065" [ref=e174]
+              - generic [ref=e175]:
+                - generic [ref=e176]:
+                  - heading "HP LP3065" [level=4] [ref=e177]:
+                    - link "HP LP3065" [ref=e178] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=47&path=20
+                  - paragraph [ref=e179]: Stop your co-workers in their tracks with the stunning new 30-inch diagonal HP LP3065 Flat Panel Mon..
+                  - generic [ref=e180]:
+                    - text: $122.00
+                    - generic [ref=e181]: "Ex Tax: $100.00"
+                - generic [ref=e182]:
+                  - button "" [ref=e183] [cursor=pointer]:
+                    - generic [ref=e184]: 
+                  - button "" [ref=e185] [cursor=pointer]:
+                    - generic [ref=e186]: 
+                  - button "" [ref=e187] [cursor=pointer]:
+                    - generic [ref=e188]: 
+            - generic [ref=e190]:
+              - link "HTC Touch HD" [ref=e192] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=28&path=20
+                - img "HTC Touch HD" [ref=e193]
+              - generic [ref=e194]:
+                - generic [ref=e195]:
+                  - heading "HTC Touch HD" [level=4] [ref=e196]:
+                    - link "HTC Touch HD" [ref=e197] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=28&path=20
+                  - paragraph [ref=e198]: HTC Touch - in High Definition. Watch music videos and streaming content in awe-inspiring high defin..
+                  - generic [ref=e199]:
+                    - text: $122.00
+                    - generic [ref=e200]: "Ex Tax: $100.00"
+                - generic [ref=e201]:
+                  - button "" [ref=e202] [cursor=pointer]:
+                    - generic [ref=e203]: 
+                  - button "" [ref=e204] [cursor=pointer]:
+                    - generic [ref=e205]: 
+                  - button "" [ref=e206] [cursor=pointer]:
+                    - generic [ref=e207]: 
+            - generic [ref=e209]:
+              - link "iPhone" [ref=e211] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=40&path=20
+                - img "iPhone" [ref=e212]
+              - generic [ref=e213]:
+                - generic [ref=e214]:
+                  - heading "iPhone" [level=4] [ref=e215]:
+                    - link "iPhone" [ref=e216] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=40&path=20
+                  - paragraph [ref=e217]: iPhone is a revolutionary new mobile phone that allows you to make a call by simply tapping a name o..
+                  - generic [ref=e218]:
+                    - text: $123.20
+                    - generic [ref=e219]: "Ex Tax: $101.00"
+                - generic [ref=e220]:
+                  - button "" [ref=e221] [cursor=pointer]:
+                    - generic [ref=e222]: 
+                  - button "" [ref=e223] [cursor=pointer]:
+                    - generic [ref=e224]: 
+                  - button "" [ref=e225] [cursor=pointer]:
+                    - generic [ref=e226]: 
+            - generic [ref=e228]:
+              - link "iPod Classic" [ref=e230] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=48&path=20
+                - img "iPod Classic" [ref=e231]
+              - generic [ref=e232]:
+                - generic [ref=e233]:
+                  - heading "iPod Classic" [level=4] [ref=e234]:
+                    - link "iPod Classic" [ref=e235] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=48&path=20
+                  - paragraph [ref=e236]: More room to move. With 80GB or 160GB of storage and up to 40 hours of battery life, the new..
+                  - generic [ref=e237]:
+                    - text: $122.00
+                    - generic [ref=e238]: "Ex Tax: $100.00"
+                - generic [ref=e239]:
+                  - button "" [ref=e240] [cursor=pointer]:
+                    - generic [ref=e241]: 
+                  - button "" [ref=e242] [cursor=pointer]:
+                    - generic [ref=e243]: 
+                  - button "" [ref=e244] [cursor=pointer]:
+                    - generic [ref=e245]: 
+            - generic [ref=e247]:
+              - link "MacBook" [ref=e249] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=43&path=20
+                - img "MacBook" [ref=e250]
+              - generic [ref=e251]:
+                - generic [ref=e252]:
+                  - heading "MacBook" [level=4] [ref=e253]:
+                    - link "MacBook" [ref=e254] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=43&path=20
+                  - paragraph [ref=e255]: Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at speeds up to 2.16GHz, t..
+                  - generic [ref=e256]:
+                    - text: $602.00
+                    - generic [ref=e257]: "Ex Tax: $500.00"
+                - generic [ref=e258]:
+                  - button "" [ref=e259] [cursor=pointer]:
+                    - generic [ref=e260]: 
+                  - button "" [ref=e261] [cursor=pointer]:
+                    - generic [ref=e262]: 
+                  - button "" [ref=e263] [cursor=pointer]:
+                    - generic [ref=e264]: 
+            - generic [ref=e266]:
+              - link "MacBook Air" [ref=e268] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=44&path=20
+                - img "MacBook Air" [ref=e269]
+              - generic [ref=e270]:
+                - generic [ref=e271]:
+                  - heading "MacBook Air" [level=4] [ref=e272]:
+                    - link "MacBook Air" [ref=e273] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=44&path=20
+                  - paragraph [ref=e274]: MacBook Air is ultrathin, ultraportable, and ultra unlike anything else. But you don’t lose in..
+                  - generic [ref=e275]:
+                    - text: $1,202.00
+                    - generic [ref=e276]: "Ex Tax: $1,000.00"
+                - generic [ref=e277]:
+                  - button "" [ref=e278] [cursor=pointer]:
+                    - generic [ref=e279]: 
+                  - button "" [ref=e280] [cursor=pointer]:
+                    - generic [ref=e281]: 
+                  - button "" [ref=e282] [cursor=pointer]:
+                    - generic [ref=e283]: 
+            - generic [ref=e285]:
+              - link "Palm Treo Pro" [ref=e287] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=29&path=20
+                - img "Palm Treo Pro" [ref=e288]
+              - generic [ref=e289]:
+                - generic [ref=e290]:
+                  - heading "Palm Treo Pro" [level=4] [ref=e291]:
+                    - link "Palm Treo Pro" [ref=e292] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=29&path=20
+                  - paragraph [ref=e293]: Redefine your workday with the Palm Treo Pro smartphone. Perfectly balanced, you can respond to busi..
+                  - generic [ref=e294]:
+                    - text: $337.99
+                    - generic [ref=e295]: "Ex Tax: $279.99"
+                - generic [ref=e296]:
+                  - button "" [ref=e297] [cursor=pointer]:
+                    - generic [ref=e298]: 
+                  - button "" [ref=e299] [cursor=pointer]:
+                    - generic [ref=e300]: 
+                  - button "" [ref=e301] [cursor=pointer]:
+                    - generic [ref=e302]: 
+            - generic [ref=e304]:
+              - link "Product 8" [ref=e306] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=35&path=20
+                - img "Product 8" [ref=e307]
+              - generic [ref=e308]:
+                - generic [ref=e309]:
+                  - heading "Product 8" [level=4] [ref=e310]:
+                    - link "Product 8" [ref=e311] [cursor=pointer]:
+                      - /url: https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=35&path=20
+                  - paragraph [ref=e312]: Product 8
+                  - generic [ref=e313]:
+                    - text: $122.00
+                    - generic [ref=e314]: "Ex Tax: $100.00"
+                - generic [ref=e315]:
+                  - button "" [ref=e316] [cursor=pointer]:
+                    - generic [ref=e317]: 
+                  - button "" [ref=e318] [cursor=pointer]:
+                    - generic [ref=e319]: 
+                  - button "" [ref=e320] [cursor=pointer]:
+                    - generic [ref=e321]: 
+          - generic [ref=e322]:
+            - list [ref=e324]:
+              - listitem [ref=e325]:
+                - generic [ref=e326]: "1"
+              - listitem [ref=e327]:
+                - link "2" [ref=e328] [cursor=pointer]:
+                  - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20&page=2
+              - listitem [ref=e329]:
+                - link ">" [ref=e330] [cursor=pointer]:
+                  - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20&page=2
+              - listitem [ref=e331]:
+                - link ">|" [ref=e332] [cursor=pointer]:
+                  - /url: https://www.cloudberrystore.services/index.php?route=product/category&language=en-gb&path=20&page=2
+            - generic [ref=e333]: Showing 1 to 10 of 12 (2 Pages)
+  - contentinfo [ref=e334]:
+    - generic [ref=e335]:
+      - generic [ref=e336]:
+        - generic [ref=e337]:
+          - heading "Information" [level=5] [ref=e338]
+          - list [ref=e339]:
+            - listitem [ref=e340]:
+              - link "Terms & Conditions" [ref=e341] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=information/information&language=en-gb&information_id=2
+            - listitem [ref=e342]:
+              - link "Delivery Information" [ref=e343] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=information/information&language=en-gb&information_id=4
+            - listitem [ref=e344]:
+              - link "About Us" [ref=e345] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=information/information&language=en-gb&information_id=1
+            - listitem [ref=e346]:
+              - link "Privacy Policy" [ref=e347] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=information/information&language=en-gb&information_id=3
+        - generic [ref=e348]:
+          - heading "Customer Service" [level=5] [ref=e349]
+          - list [ref=e350]:
+            - listitem [ref=e351]:
+              - link "Contact Us" [ref=e352] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=information/contact&language=en-gb
+            - listitem [ref=e353]:
+              - link "Returns" [ref=e354] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=account/returns.add&language=en-gb
+            - listitem [ref=e355]:
+              - link "Site Map" [ref=e356] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=information/sitemap&language=en-gb
+        - generic [ref=e357]:
+          - heading "Extras" [level=5] [ref=e358]
+          - list [ref=e359]:
+            - listitem [ref=e360]:
+              - link "Brands" [ref=e361] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/manufacturer&language=en-gb
+            - listitem [ref=e362]:
+              - link "Affiliate" [ref=e363] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=account/affiliate&language=en-gb
+            - listitem [ref=e364]:
+              - link "Specials" [ref=e365] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=product/special&language=en-gb
+        - generic [ref=e366]:
+          - heading "My Account" [level=5] [ref=e367]
+          - list [ref=e368]:
+            - listitem [ref=e369]:
+              - link "My Account" [ref=e370] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=account/account&language=en-gb
+            - listitem [ref=e371]:
+              - link "Order History" [ref=e372] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=account/order&language=en-gb
+            - listitem [ref=e373]:
+              - link "Wish List" [ref=e374] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=account/wishlist&language=en-gb
+            - listitem [ref=e375]:
+              - link "Newsletter" [ref=e376] [cursor=pointer]:
+                - /url: https://www.cloudberrystore.services/index.php?route=account/newsletter&language=en-gb
+      - separator [ref=e377]
+      - paragraph [ref=e378]:
+        - text: Powered By
+        - link "OpenCart" [ref=e379] [cursor=pointer]:
+          - /url: https://www.opencart.com
+        - text: Your Store © 2026

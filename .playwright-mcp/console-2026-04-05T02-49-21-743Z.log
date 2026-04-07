@@ -1,0 +1,2 @@
+[   31388ms] [LOG] {success: Success: You have added <a href="https://www.cloud…ckout/cart&amp;language=en-gb">shopping cart</a>!} @ https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=43:433
+[   49517ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.cloudberrystore.services/index.php?route=checkout/checkout&language=en-gb:0
